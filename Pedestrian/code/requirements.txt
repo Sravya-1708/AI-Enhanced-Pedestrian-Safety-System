@@ -1,0 +1,8 @@
+# --- Needed for Review-1 prototypes (offline) ---
+opencv-python>=4.8
+numpy>=1.24
+
+# --- Needed from Review-2 onward (require internet the first time you run them) ---
+ultralytics>=8.2      # YOLOv8 detector (yolo_detector_stub.py)
+torch>=2.1             # backbone for ultralytics, and for the LSTM/Transformer
+                        # upgrade of the crossing-intention model
